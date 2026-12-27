@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研流程图设计 · Research Flowchart"
+  short_description: "读懂论文方法，选择图形结构，写出能直接交给绘图工具的科研流程图提示词"
+  default_prompt: "请用 $research-flowchart 阅读我的材料，选择合适的图形，并写出一份可独立使用的中文绘图提示词。"
